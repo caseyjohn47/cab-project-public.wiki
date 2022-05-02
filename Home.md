@@ -2,6 +2,8 @@
 
 Our web application looks to answer the question "when is it most economical and least polluting for The College of New Jersey campus to produce its own power as opposed to using an electrical grid on both a site and source basis?" Our wiki provides links to all future documents that will be submitted.
 
+NOTE: Releases only available in organization repository, not this public one.
+
 ## Project Proposal Draft (Stage II-a)
 
 [Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/2a/Project%20Specs%20(initial).pdf)
