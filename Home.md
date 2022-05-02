@@ -4,7 +4,7 @@ Our web application looks to answer the question "when is it most economical and
 
 ## Project Proposal Draft (Stage II-a)
 
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/2a/Project%20Specs%20(initial).pdf)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/2a/Project%20Specs%20(initial).pdf)
 
 ## Project Proposal Presentation (Stage II-a)
 
