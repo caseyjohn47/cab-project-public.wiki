@@ -8,34 +8,34 @@ Our web application looks to answer the question "when is it most economical and
 
 ## Project Proposal Presentation (Stage II-a)
 
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/2a/Proposal%20Presentation.pdf)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/2a/Proposal%20Presentation.pdf)
 
 ## Project Proposal Finished (Stage II-b)
 
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/2b/Project%20Specifications%20(Final).pdf)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/2b/Project%20Specifications%20(Final).pdf)
 
 ## Database Model (Stage III)
 
 ### Estimations and Overview
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/3/Database%20Model.pdf)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/3/Database%20Model.pdf)
 
 ### ER Diagram
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/3/Stage%203%20-%20ER%20Diagram.png)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/3/Stage%203%20-%20ER%20Diagram.png)
 
 ### Relational Schema
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/3/Stage%203%20-%20Relational%20Schema.png)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/3/Stage%203%20-%20Relational%20Schema.png)
 
 ## Mid-Semester Project Report
 
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/mid_semester_report/Mid%20Semester%20Report%20Doc.pdf)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/mid_semester_report/Mid%20Semester%20Report%20Doc.pdf)
 
 ## Mid-Semester Presentation
 
-[Link](https://github.com/Tcaseyjohn47/cab-project-public/blob/main/doc/mid_semester_report/Mid-Semester%20Presentation.pdf)
+[Link](https://github.com/Tcaseyjohn47/cab-project-public/tree/main/doc/mid_semester_report/Mid-Semester%20Presentation.pdf)
 
 ## Database Design (Stage IV)
 
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/4/Elaboration_%20Database%20Design.pdf)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/4/Elaboration_%20Database%20Design.pdf)
 
 ## Tables and Queries (Stage V-a)
 
@@ -47,7 +47,7 @@ Our web application looks to answer the question "when is it most economical and
 
 ## Final Project Presentation (Stage VI)
 
-[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/final_report/CSC%20315%20Collab%20Project%20Presentation.pdf)
+[Link](https://github.com/caseyjohn47/cab-project-public/tree/main/doc/final_report/CSC%20315%20Collab%20Project%20Presentation.pdf)
 
 ## Final Project Report (Stage VII)
 
