@@ -53,3 +53,4 @@ NOTE: Releases only available in organization repository, not this public one.
 
 ## Final Project Report (Stage VII)
 
+[Link](https://github.com/caseyjohn47/cab-project-public/blob/main/doc/final_report/Final%20Project%20Report.pdf)
